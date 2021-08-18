@@ -18,6 +18,9 @@ Uma breve apresentação dos nossos visionários:
 
 ***
 ### Felipe Padilha
+* Estudante de Ciência da Computação na Faculdade de Computação e Informática do Mackenzie.
+* Tenho grande interesse em Marketing Digital e tecnologia.
+* Grande fã de futebol e tênis de mesa, além de tocar violão nas horas vagas.
 
 ***
 ### Pedro Barretto
