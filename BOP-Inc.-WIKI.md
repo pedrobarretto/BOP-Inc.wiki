@@ -13,7 +13,7 @@ Uma breve apresentação dos nossos visionários:
 
 ### **Carlos Oliveira**
 * Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie.
-* Interesse em front-end e UI/UX Design.
+* Interesse em front end e UI/UX Design.
 * Leitor nas horas vagas.
 
 ***
@@ -24,3 +24,6 @@ Uma breve apresentação dos nossos visionários:
 
 ***
 ### Pedro Barretto
+* Desenvolvedor Front end na Frexco Alimentos, estudantes nas horas vagas.
+* Gosto de atuar em aplicações web, tanto no front quanto no back.
+* Tenho grande interesse em Xadrez.
