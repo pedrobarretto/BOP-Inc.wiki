@@ -11,5 +11,5 @@
 
 ## Informações de Entrada e Saída
  - **Fluxograma:**
-![Fluxograma do negócio]
+
 ![fluxograma](https://lh3.googleusercontent.com/Ek8VSfvehyS8IA0RwOUMRXAGL_VDeq-Hy4qp8pFS4uGPE5LFFnEJg-ByQLc3W9McuwywW_Q=s154)
