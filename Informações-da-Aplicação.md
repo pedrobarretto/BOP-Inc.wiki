@@ -12,4 +12,4 @@
 ## Informações de Entrada e Saída
  - **Fluxograma:**
 
-![fluxograma](https://lh3.googleusercontent.com/Ek8VSfvehyS8IA0RwOUMRXAGL_VDeq-Hy4qp8pFS4uGPE5LFFnEJg-ByQLc3W9McuwywW_Q=s154)
+![fluxograma](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma.jpeg)
