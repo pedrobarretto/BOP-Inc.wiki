@@ -10,6 +10,14 @@
  - O cliente terá os livros disponíveis para alugar, e poderá realizar tal ato.
 
 ## Informações de Entrada e Saída
- - **Fluxograma:**
+ - **Fluxograma da interface do locador:**
 
-![fluxograma](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma.jpeg)
+ ![Fluxograma da interface do locador](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma-locador.jpeg?raw=true)
+
+ - **Fluxograma da interface do cliente:**
+
+![Fluxograma da interface do cliente](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma-cliente.png?raw=true)
+
+ - **Fluxograma da devolução:**
+
+![Fluxograma da devolução](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma-devolucao.jpeg?raw=true)
