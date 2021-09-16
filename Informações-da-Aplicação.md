@@ -21,3 +21,6 @@
  - **Fluxograma da devolução:**
 
 ![Fluxograma da devolução](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxograma-devolucao.jpeg?raw=true)
+
+## Caso de Uso
+![Caso de Uso do negócio](https://github.com/pedrobarretto/BOP-Inc/blob/main/Caso%20de%20Uso.jpeg?raw=true)
