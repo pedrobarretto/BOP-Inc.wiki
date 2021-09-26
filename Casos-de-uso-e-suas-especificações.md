@@ -18,4 +18,8 @@
 ## Especificação do Caso de Uso - Devolve livro
 * Feito por Felipe Padilha Ferreira
 
+![Tabela de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Casos%20de%20Devolve%20Livro%20-%20Vis%C3%A3o%20Cliente.png)
 
+![Fluxo Principal de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Fluxo%20principal%20-Devolve%20Livro.png)
+
+![Fluxo alternativo de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Fluxo%20Alternativo%20-%20Devolve%20livro.png)
