@@ -14,3 +14,8 @@
 ![Fluxo Principal de aluga livros](https://github.com/pedrobarretto/BOP-Inc/blob/main/FluxoPrincipalAlugaLivro.png?raw=true)
 
 ![Fluxos Alternativos de aluga livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/FluxoAlternativoAlugaLivro.png?raw=true)
+
+## Especificação do Caso de Uso - Devolve livro
+* Feito por Felipe Padilha Ferreira
+
+
