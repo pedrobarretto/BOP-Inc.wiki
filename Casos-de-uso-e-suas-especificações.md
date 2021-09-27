@@ -28,3 +28,6 @@
 * Feito por Pedro Galvão Barretto
 
 ![Tabela de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/disponibiliza-livro.png)
+(https://github.com/pedrobarretto/BOP-Inc/blob/main/disponibiliza-livro-condicoes.png)
+![Devolve Livro - Fluxo Principal] (https://github.com/pedrobarretto/BOP-Inc/blob/main/dl-principal.png)
+![Devolve Livro - Fluxo Alternativo] (https://github.com/pedrobarretto/BOP-Inc/blob/main/dl-alternativo.png)
