@@ -23,3 +23,8 @@
 ![Fluxo Principal de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Fluxo%20principal%20-Devolve%20Livro.png)
 
 ![Fluxo alternativo de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Fluxo%20Alternativo%20-%20Devolve%20livro.png)
+
+## Especificação do Caso de Uso - Disponibiliza livro
+* Feito por Pedro Galvão Barretto
+
+![Tabela de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/disponibiliza-livro.png)
