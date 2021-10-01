@@ -52,6 +52,7 @@
 - **Pedido:**
    - _**Pedido:**_ Frete, Livros, Nº do pedido, Preço, Desconto.
    - _**Associação:**_ Pedido finaliza Pagamento, Pedido é realizado pelo Cliente, Pedido possui Livro.
+   - _**Composição:**_ Pedido é composto por Livro
 
 - **Pagamento:**
    - _**Pagamento:**_ Valor, Dados, Aprovação.
@@ -65,6 +66,7 @@
 - **Livro:**
    - _**Pedido:**_ Título, Gênero, Autor, Preço, Avaliação.
    - _**Associação:**_ Livro é buscado pela Transportadora, Livro é ofertado pelo Locador, Livro é possuído por Pedido.
+   - _**Composição:**_ Livro compõe Pedido.
 
 - **Locador:**
    - _**Pedido:**_ E-mail, CPF, Senha, Nome, Livros em oferta.
