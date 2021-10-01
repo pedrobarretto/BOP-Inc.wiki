@@ -38,3 +38,7 @@
    - _**Processa pagamento:**_ Analisa a forma de pagamento para aprovar ou recusar o pedido.
    - _**Disponibiliza livro:**_ O locador cria a oferta de seu livro para ser adicionado ao catálogo e um cliente poder alugá-lo.
    - _**Entrega livro:**_ Primeiro, o transporte leva o livro do locador para o cliente e, após algum tempo, tem que buscar o livro no cliente para levar ao locador de volta.
+
+## Diagrama de Classe de Domínio
+
+![Diagrama de Classe de Domínio](https://github.com/pedrobarretto/BOP-Inc/blob/main/DiagramaDeClasse.png?raw=true)
