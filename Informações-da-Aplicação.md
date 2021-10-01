@@ -42,3 +42,30 @@
 ## Diagrama de Classe de Domínio
 
 ![Diagrama de Classe de Domínio](https://github.com/pedrobarretto/BOP-Inc/blob/main/DiagramaDeClasse.png?raw=true)
+
+**Dicionário de dados:**
+
+- **Cliente:**
+   - _**Atributos:**_ E-mail, CPF, Senha, Nome, Quantidade de livros alugados.
+   - _**Associação:**_ Cliente realiza Pedido.
+
+- **Pedido:**
+   - _**Pedido:**_ Frete, Livros, Nº do pedido, Preço, Desconto.
+   - _**Associação:**_ Pedido finaliza Pagamento, Pedido é realizado pelo Cliente, Pedido possui Livro.
+
+- **Pagamento:**
+   - _**Pagamento:**_ Valor, Dados, Aprovação.
+   - _**Associação:**_ Pagamento é finalizado pelo Pedido.
+   - _**Generalização:**_ Cartão de crédito, PIX, Cartão de débito.
+
+- **Transportadora:**
+   - _**Pedido:**_ Veículo, Motorista.
+   - _**Associação:**_ Transportadora busca Livro.
+
+- **Livro:**
+   - _**Pedido:**_ Título, Gênero, Autor, Preço, Avaliação.
+   - _**Associação:**_ Livro é buscado pela Transportadora, Livro é ofertado pelo Locador, Livro é possuído por Pedido.
+
+- **Locador:**
+   - _**Pedido:**_ E-mail, CPF, Senha, Nome, Livros em oferta.
+   - _**Associação:**_ Locador oferta Livro.
