@@ -41,7 +41,7 @@
 
 ## Diagrama de Classe de Domínio
 
-![Diagrama de Classe de Domínio](https://github.com/pedrobarretto/BOP-Inc/blob/main/DiagramaDeClasse.png?raw=true)
+![Diagrama de Classe de Domínio](https://github.com/pedrobarretto/BOP-Inc/blob/main/DiagramaDeClassev2.png?raw=true)
 
 **Dicionário de dados:**
 
@@ -50,8 +50,8 @@
    - _**Associação:**_ Cliente realiza Pedido.
 
 - **Pedido:**
-   - _**Pedido:**_ Frete, Livros, Nº do pedido, Preço, Desconto.
-   - _**Associação:**_ Pedido finaliza Pagamento, Pedido é realizado pelo Cliente, Pedido possui Livro.
+   - _**Pedido:**_ Frete, ID do Livro, Nº do pedido, Preço, Desconto, ID do locador.
+   - _**Associação:**_ Pedido finaliza Pagamento, Pedido é realizado pelo Cliente, Pedido possui Livro, Pedido é buscado por Transportadora.
    - _**Composição:**_ Pedido é composto por Livro
 
 - **Pagamento:**
@@ -61,13 +61,13 @@
 
 - **Transportadora:**
    - _**Pedido:**_ Veículo, Motorista.
-   - _**Associação:**_ Transportadora busca Livro.
+   - _**Associação:**_ Transportadora busca Pedido.
 
 - **Livro:**
-   - _**Pedido:**_ Título, Gênero, Autor, Preço, Avaliação.
+   - _**Pedido:**_ Título, Gênero, Autor, Preço, Avaliação, ID do livro.
    - _**Associação:**_ Livro é buscado pela Transportadora, Livro é ofertado pelo Locador, Livro é possuído por Pedido.
    - _**Composição:**_ Livro compõe Pedido.
 
 - **Locador:**
-   - _**Pedido:**_ E-mail, CPF, Senha, Nome, Livros em oferta.
+   - _**Pedido:**_ E-mail, CPF, Senha, Nome, Livros em oferta, ID do Locador.
    - _**Associação:**_ Locador oferta Livro.
