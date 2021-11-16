@@ -65,7 +65,7 @@
 
 - **Livro:**
    - _**Pedido:**_ Título, Gênero, Autor, Preço, Avaliação, ID do livro.
-   - _**Associação:**_ Livro é buscado pela Transportadora, Livro é ofertado pelo Locador, Livro é possuído por Pedido.
+   - _**Associação:**_ Livro é ofertado pelo Locador, Livro é possuído por Pedido.
    - _**Composição:**_ Livro compõe Pedido.
 
 - **Locador:**
