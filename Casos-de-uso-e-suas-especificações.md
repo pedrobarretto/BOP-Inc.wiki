@@ -24,13 +24,13 @@
 
 ![Fluxo alternativo de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/b6e4e081d7157b274f0dd8ea82769553c2d2aa26/Fluxo%20Alternativo%20-%20Devolve%20livro.png)
 
-## Especificação do Caso de Uso - Disponibiliza livro
+## Especificação do Caso de Uso - Rastreio e Devolução de Livro
 * Feito por Pedro Galvão Barretto
 
-![Tabela de devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/disponibiliza-livro.png)
+![Tabela de Rastreio e Devolução de Livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/regras-rastreio-devolve.png)
 
-![](https://github.com/pedrobarretto/BOP-Inc/blob/main/disponibiliza-livro-condicoes.png)
+![](https://github.com/pedrobarretto/BOP-Inc/blob/main/casos.png)
 
-![Devolve Livro - Fluxo Principal](https://github.com/pedrobarretto/BOP-Inc/blob/main/dl-principal.png)
+![Rastreio e Devolução de Livro - Fluxo Principal](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxo-principal.png)
 
-![Devolve Livro - Fluxo Alternativo](https://github.com/pedrobarretto/BOP-Inc/blob/main/dl-alternativo.png)
+![Rastreio e Devolução de Livro - Fluxo Alternativo](https://github.com/pedrobarretto/BOP-Inc/blob/main/fluxo-alternativo.png)
