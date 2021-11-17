@@ -7,3 +7,8 @@
 * Feito por Felipe Padilha Ferreira
 
 ![Diagrama de Sequência - Devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/173ddb65bf7d3aa4546931b214405dc0b01fc720/Diagrama%20de%20Sequ%C3%AAncia%20inicial%20-%20Devolve%20livro.png)
+
+# Diagrama de Sequência - Rastreio e Devolução de Livro
+* Feito por Pedro Galvão Barretto
+
+![Diagrama de Sequência - Rastreio e Devolução de Livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/rast-devolve-sequencia.png)
