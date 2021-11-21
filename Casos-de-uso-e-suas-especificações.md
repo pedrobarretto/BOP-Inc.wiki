@@ -1,5 +1,5 @@
 ## Diagrama de Caso de Uso
-![Caso de Uso do negócio](https://github.com/pedrobarretto/BOP-Inc/blob/main/Caso%20de%20Uso.PNG?raw=true)
+![Caso de Uso do negócio](https://github.com/pedrobarretto/BOP-Inc/blob/main/Diagrama%20de%20Caso%20de%20Uso%20-%20V2.png?raw=true)
 
 
 ## Regras do Negócio
