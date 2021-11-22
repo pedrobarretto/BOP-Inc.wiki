@@ -2,6 +2,7 @@
 * Feito por Carlos Manoel Pedrosa de Oliveira
 
 ![Diagrama de Sequência - Aluga livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/Aluga%20Livro%20-%20Diagrama%20de%20Sequencia.png?raw=true)
+![Diagrama de Sequência Completo - Aluga livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/Diagrama%20de%20Sequencia%20-%20Finalizado%20-%20Aluga%20Livro.png?raw=true)
 
 # Diagrama de Sequência - Devolve livro
 * Feito por Felipe Padilha Ferreira
