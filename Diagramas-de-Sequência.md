@@ -1,3 +1,8 @@
+# Diagrama de Classe
+* De Carlos Manoel Pedrosa de Oliveira, Felipe Padilha Ferreira e Pedro Galvão Barretto.
+
+![Diagrama de Classe Completo](https://github.com/pedrobarretto/BOP-Inc/blob/main/DiagramaClasse_Final.png?raw=true)
+
 # Diagrama de Sequência - Aluga livro
 * Feito por Carlos Manoel Pedrosa de Oliveira
 
