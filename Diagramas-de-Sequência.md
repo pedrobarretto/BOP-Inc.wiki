@@ -14,3 +14,4 @@
 * Feito por Pedro Galvão Barretto
 
 ![Diagrama de Sequência - Rastreio e Devolução de Livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/rast-devolve-sequencia.png)
+![Diagrama de Sequência - Rastreio e Devolução de Livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/sd_pedro.png)
