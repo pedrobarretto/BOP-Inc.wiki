@@ -12,8 +12,14 @@
 # Caso de Uso - Devolve livro
 * Feito por Felipe Padilha Ferreira
 
+### Diagrama de Sequência:
+
 ![Diagrama de Sequência Inicial - Devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/173ddb65bf7d3aa4546931b214405dc0b01fc720/Diagrama%20de%20Sequ%C3%AAncia%20inicial%20-%20Devolve%20livro.png)
 ![Diagrama de Sequência - Devolve livro](https://github.com/pedrobarretto/BOP-Inc/blob/c12ea058dfde13d91eedafabd2512b3bd2dc082b/Diagrama%20de%20Sequ%C3%AAncia%20-%20Devolve%20livro.png)
+
+### Diagrama de Classe:
+
+![Diagrama de Classe - Devolve Livro](https://github.com/pedrobarretto/BOP-Inc/blob/main/Diagrama%20de%20Classe%20-%20Devolve%20Livro.png?raw=true)
 
 
 # Caso de Uso - Rastreio e Devolução de Livro
